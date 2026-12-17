@@ -1,0 +1,11 @@
+# code/senet_visualization.py, notebooks/*.ipynb
+torch
+torchvision
+opencv-python
+scikit-image
+# code/mnist_autoencoder_visualizer.py
+tensorflow
+# 공통
+numpy
+matplotlib
+pillow
